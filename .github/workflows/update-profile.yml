@@ -31,3 +31,4 @@ jobs:
 
       - name: Update profiles.dev
         uses: ./action
+node --trace-deprecation ...
